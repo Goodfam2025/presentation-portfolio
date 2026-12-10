@@ -7,7 +7,7 @@ Each sample is a single slide in two states:
     samples/<name>/after.pptx    the reconstruction
 
 Everything is generated, so the repository is reproducible. All example content
-is synthetic — no employer, client, or public-sector data appears anywhere.
+is synthetic. No employer, client, or public-sector data appears anywhere.
 
 Run:  .venv/bin/python build.py
 """
@@ -253,7 +253,7 @@ def sample_02_before(path: Path) -> None:
     prs = new_deck()
     s = blank(prs)
     tf = textbox(s, Inches(0.5), Inches(0.35), Inches(12.3), Inches(0.8))
-    para(tf, "Reporting architecture — current state and target state",
+    para(tf, "Reporting architecture: current state and target state",
          size=20, bold=True, first=True)
 
     boxes = [
@@ -287,7 +287,7 @@ def sample_02_before(path: Path) -> None:
              "(≥99.5% row-level match over 20 business days)", size=11, space_after=4)
 
     tf = textbox(s, Inches(0.6), Inches(6.4), Inches(12.2), Inches(0.6))
-    para(tf, "Phase 1: Q1  ·  Phase 2: Q2  ·  Phase 3: Q3 — dependent on platform "
+    para(tf, "Phase 1: Q1  ·  Phase 2: Q2  ·  Phase 3: Q3, dependent on platform "
              "engineering capacity allocation.", size=9, color=MUTED, first=True)
     prs.save(path)
 
@@ -309,7 +309,7 @@ def sample_02_after(path: Path) -> None:
     # three-stage plain-language flow
     stages = [
         ("Today", "Nightly file drop", "Answers arrive 3 days late"),
-        ("Phase 1–2", "Live feed, one source of truth", "Same-day answers, audit trail kept"),
+        ("Phase 1 and 2", "Live feed, one source of truth", "Same-day answers, audit trail kept"),
         ("Phase 3", "Old file drops retired", "One system, no double entry"),
     ]
     left = Inches(0.75)
@@ -326,7 +326,7 @@ def sample_02_after(path: Path) -> None:
     rule_line(s, Inches(0.75), Inches(5.2), Inches(11.83))
     tf = textbox(s, Inches(0.75), Inches(5.4), Inches(5.6), Inches(1.3))
     para(tf, "Decision requested", size=10, color=MUTED, caps=True, first=True, space_after=5)
-    para(tf, "Fund Phases 1–2 this quarter.", size=15, color=INK, line=1.15)
+    para(tf, "Fund Phases 1 and 2 this quarter.", size=15, color=INK, line=1.15)
 
     tf = textbox(s, Inches(6.6), Inches(5.4), Inches(5.9), Inches(1.3))
     para(tf, "What does not change", size=10, color=MUTED, caps=True, first=True, space_after=5)
@@ -359,7 +359,7 @@ def sample_03_before(path: Path) -> None:
     para(tf, "Quarter to date by office", size=22, bold=True, first=True)
 
     chart = _office_chart(s)
-    # the "before" chart is unchanged on purpose: values, geometry, labels, colour.
+    # the "before" chart is unchanged on purpose: values, geometry, labels, color.
     # Only the title and the annotation around it are wrong.
 
     tf = textbox(s, Inches(0.5), Inches(5.7), Inches(12.2), Inches(1.5))
@@ -382,7 +382,7 @@ def sample_03_after(path: Path) -> None:
     para(tf, "Two offices sit below the 90% standard and need a corrective plan",
          size=28, bold=True, line=0.95, first=True)
 
-    # identical chart geometry and identical values — deliberately unchanged
+    # identical chart geometry and identical values, deliberately unchanged
     _office_chart(s)
 
     tf = textbox(s, Inches(9.1), Inches(2.1), Inches(3.4), Inches(3.4))

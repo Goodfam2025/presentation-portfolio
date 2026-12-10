@@ -43,21 +43,21 @@ def main() -> int:
     after = HERE / "after.png"
     for p in (before, after):
         if not p.exists():
-            print(f"missing render: {p.name} — see the instructions in this file")
+            print(f"missing render: {p.name}. See the instructions in this file")
             return 1
 
     cb, ca = crop(before), crop(after)
     if cb.size != ca.size:
-        print(f"FAIL — crop sizes differ: {cb.size} vs {ca.size}")
+        print(f"FAIL: crop sizes differ: {cb.size} vs {ca.size}")
         return 1
 
     diff = ImageChops.difference(cb, ca)
     bbox = diff.getbbox()
     if bbox is not None:
-        print(f"FAIL — chart region differs at {bbox}; the change log's claim is now false")
+        print(f"FAIL: chart region differs at {bbox}; the change log's claim is now false")
         return 1
 
-    print(f"PASS — chart region is pixel-identical across {cb.size[0]}x{cb.size[1]} px")
+    print(f"PASS: chart region is pixel-identical across {cb.size[0]}x{cb.size[1]} px")
     return 0
 
 
