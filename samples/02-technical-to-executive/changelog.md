@@ -17,24 +17,24 @@ what they are being asked to approve.
 
 | # | Element | Before | After | Why |
 |---|---|---|---|---|
-| 1 | **Title** | "Reporting architecture: current state and target state" | "Reporting lag: 3 days today, 4 hours by Q3" | A topic titles the subject; an action titles the decision. The audience's question is "how long do I wait for an answer," so that becomes the title. |
-| 2 | **Subtitle** | none | "The work is a plumbing change. The reason to fund it is that regulatory answers currently arrive after the deadline they exist to meet." | Names the cost of inaction in one sentence. Without it, "reporting lag" sounds like an inconvenience rather than a compliance exposure. |
-| 3 | **Five-box architecture** | source to ingestion to warehouse to serving to consumers, each annotated with tooling | replaced by a three-stage journey: today, Phase 1 and 2, Phase 3 | Topology is an implementation detail. The committee is choosing between two states of the world ("3 days" and "4 hours") and a sequence. Five boxes force them to reconstruct that themselves. |
-| 4 | **Tool names in the visible layer** | Kafka Connect, dbt, SCD2, idempotent upserts, schema registry | removed from the body, retained in the appendix | Every one of these is load-bearing for the engineers and irrelevant to the decision. Removing them is a layout decision, not a claim that they do not matter. |
-| 5 | **Four dense bullets** | mitigation list covering event-driven ingestion, idempotency, SCD2, and parity thresholds | compressed into the stage descriptions | Four bullets of equal weight give no sense of sequence. The same content as three stages gives the committee a funding decision. |
-| 6 | **Phase footer** | "Phase 1: Q1, Phase 2: Q2, Phase 3: Q3, dependent on engineering capacity" | kept as a commitment, restated as the timeline in the title | The sequence and the capacity dependency are real constraints. They are not softened. "By Q3" now sits in the title where it will be quoted back. |
-| 7 | **"What does not change" panel** | not present | "Semantic model, access rules, and every published number..." | Pre-empts the objection that actually stops this kind of funding: will my numbers change? Answering it before it is asked is cheaper than answering it in the meeting. |
-| 8 | **Decision block** | implied by the bullet list | "Fund Phases 1 and 2 this quarter." | The slide previously described work. It now requests a specific approval, which is the only thing a committee can grant. |
-| 9 | **Visual weight** | five outlined boxes with drop shadows, equal emphasis | three filled panels, muted final stage, one accent color | Equal emphasis on five stages hides that Phase 3 is contingent. The muted third panel makes the dependency visible without a footnote. |
+| 1 | **Title** | "Reporting architecture: current state and target state" | "Reporting lag: 3 days today, 4 hours by Q3" | A title that names the topic tells you what the slide is about. This one should answer "how long do I wait for an answer," because that is the first question the reader has. |
+| 2 | **Subtitle** | none | "The work is a plumbing change. The reason to fund it is that regulatory answers currently arrive after the deadline they exist to meet." | This statement explains the risk of not complying with the policy. 'Reporting lag' sounds benign but as described, it leaves the company open to compliance risks. |
+| 3 | **Five-box architecture** | From source to ingestion to warehouse to serving, to consumption. Tooling should be annotated on each stage. | replaced with three stages: today, Phase 1 & 2, Phase 3. | Five boxes would make them work out the sequence and the timing themselves. |
+| 4 | **Tool names in the visible layer** | Kafka Connect, dbt, SCD2, idempotent upserts, schema registry | removed from the body, retained in the appendix | Although these items are crucial to understand the solution, for the committee making this decision, they are completely unnecessary. Removing them does not mean we don't care about them. |
+| 5 | **Four dense bullets** | mitigation list covering event-driven ingestion, idempotency, SCD2, and parity thresholds | compressed into the stage descriptions | Rewritten as three stages, the same content gives the committee something to fund. |
+| 6 | **Phase footer** | "Phase 1: Q1, Phase 2: Q2, Phase 3: Q3, dependent on engineering capacity" | kept as a commitment, restated as the timeline in the title | The sequence and the capacity dependency are real constraints, not softened. "By Q3" now sits in the title, where it will be quoted back. |
+| 7 | **"What does not change" panel** | not present | "Semantic model, access rules, and every published number..." | Addresses in advance the concern that people have in this type of situation 'will this change what is reported?' Answering this first saves time during the presentation. |
+| 8 | **Decision block** | implied by the bullet list | "Fund Phases 1 and 2 this quarter." | Previously the slide was describing the work. This has been updated to request the approval the committee would need to grant. |
+| 9 | **Visual weight** | five outlined boxes with drop shadows, equal emphasis | three filled panels, muted final stage, one accent color | Describing each of the five stages equally may distract from Phase 3 being conditional. The third panel being greyed out shows the dependency without a footnote. |
 
 ## Left deliberately unchanged
 
 | Element | Why it stays |
 |---|---|
-| **The three-phase sequence and the quarter boundaries** | This is the plan the organization has already committed to. A redesign that quietly re-phased it would be a substantive change disguised as a layout change. |
-| **The 99.5% row-level parity threshold over 20 business days** | It is the specific, testable condition for retiring the legacy extracts. Moved to the appendix, not deleted. It is the answer when an engineer asks "how do we know it is safe?" |
-| **Snowflake and Power BI as the platform** | The audience is not choosing a vendor. Re-litigating tool choice inside a funding slide would reopen a settled decision. |
-| **The architecture diagram, in full** | It is correct and necessary for the engineering review. Its problem was placement, not content, so it is appended rather than discarded. |
+| **The three-phase sequence and the quarter boundaries** | This is what the organization is committed to. If we redesigned this and re-phased it quietly, that would change things dramatically and go beyond layout change. |
+| **The 99.5% row-level parity threshold over 20 business days** | These are the criteria for retiring the legacy extracts. Moved to the appendix. This answers "how do we know it is safe?" |
+| **Snowflake and Power BI as the platform** | The purpose of this presentation is not to select a vendor, so discussing reasons for using specific software over another is not necessary. |
+| **The architecture diagram, in full** | The engineering review needs it. Its problem was placement, not content, so it moved to the appendix. |
 
 ## The line I would not cross
 
