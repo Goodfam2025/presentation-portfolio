@@ -413,12 +413,29 @@ SAMPLES = {
 }
 
 
+def stamp(path, title: str) -> None:
+    """Replace the template's document properties with the author's own."""
+    prs = Presentation(path)
+    cp = prs.core_properties
+    cp.author = "Adam Goodman"
+    cp.last_modified_by = "Adam Goodman"
+    cp.title = title
+    cp.subject = ""
+    cp.comments = ""
+    cp.category = ""
+    cp.keywords = ""
+    cp.revision = 1
+    prs.save(path)
+
+
 def main() -> int:
     for name, (before, after) in SAMPLES.items():
         out = ROOT / "samples" / name
         out.mkdir(parents=True, exist_ok=True)
         before(out / "before.pptx")
         after(out / "after.pptx")
+        stamp(out / "before.pptx", f"{name} - before")
+        stamp(out / "after.pptx", f"{name} - after")
         print(f"built {name}")
     return 0
 
