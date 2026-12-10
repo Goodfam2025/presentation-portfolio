@@ -27,24 +27,24 @@ What was wrong was everything around the chart.
 | # | Element | Before | After | Why |
 |---|---|---|---|---|
 | 1 | **Title** | "Quarter to date by office" | "Two offices sit below the 90% standard and need a corrective plan" | The title currently used states the period of time, which is already known by the audience. The message of the finding must be on the title. |
-| 2 | **The finding's location** | second sentence of a body bullet | the title | This was already correct on the slide, but it was buried in the second sentence of a bullet, effectively invisible. |
+| 2 | **The finding's location** | Second sentence of a body bullet. | The title. | This was already correct on the slide, but it was buried in the second sentence of a bullet, effectively invisible. |
 | 3 | **Quantification** | "below 90 percent" | "86.0% · 4.0 pts short" and "83.6% · 6.4 pts short" | How large the gap is would determine the severity of the recovery action. Readers had to do the math to figure out how big the gaps were. |
-| 4 | **Standard's scope** | implied | "Standard applied to all five offices for the quarter." | Stops the argument that the standard was applied unfairly. It removes one line of argument they could use. |
-| 5 | **Decision block** | none | "Issue corrective action plans for Riverside and Westbrook; no change for the other three." | The slide described a situation. It now resolves one. |
-| 6 | **Body bullets** | two sentences restating the chart | Finding moved into the title. The gaps go in the annotation panel. | Having the finding as the title and again as bullet points is redundant. |
-| 7 | **Annotation panel** | none | right-hand panel with the two failing offices and their gaps | Places the number beside the bar's name, so the reader does not have to match bar to label. |
+| 4 | **Standard's scope** | Implied | "Standard applied to all five offices for the quarter." | Stops the argument that the standard was applied unfairly. It removes one line of argument they could use. |
+| 5 | **Decision block** | None | "Issue corrective action plans for Riverside and Westbrook; no change for the other three." | The slide described a situation. It now resolves one. |
+| 6 | **Body bullets** | Two sentences restating the chart. | Finding moved into the title. The gaps go in the annotation panel. | Having the finding as the title and again as bullet points is redundant. |
+| 7 | **Annotation panel** | None | Right-hand panel with the two failing offices and their gaps. | Places the number beside the bar's name, so the reader does not have to match bar to label. |
 
 ## Left deliberately unchanged, and why each one was tempting
 
 | Element | The temptation | Why it stays |
 |---|---|---|
 | **The chart itself** | Recreate with sample 01 and 02's style. | It's in that style now. Styling it further would be style for the sake of it, and the comparison above is there to show we did not change it. |
-| **Bar chart, not horizontal bar** | Horizontal bars read better with long office names | Names are brief. Horizontal would just waste horizontal space. |
-| **Category order** | Sort descending, failing offices first | Reordering would destroy the only structure here, and the reader would have to hunt for each office by name. The failing two are called out in the panel. |
-| **No axis labels or gridlines** | Add a y-axis so the scale is explicit | Each bar already states its value, so an axis would be repetitive clutter. The scale starts at zero, so nothing is exaggerated. |
-| **No 90% reference line** | Draw the standard so "below" is visible | A percentage-point gap is more explicit than a line. |
-| **Same five offices, same quarter** | Trim to the two that matter | To show the other three comply, we have to show the standard was applied to all five. Leaving them off would prompt the question "what about the others?" and the slide already answers it. |
-| **Color** | Color the two failing bars red | Most business slides use color for emphasis. It does not help colorblind or visually impaired readers, and it makes the chart carry an argument the title should make. The annotation panel does the emphasis work. |
+| **Bar chart, not horizontal bar** | Horizontal bars read better when the office names are long. | Names are brief. Horizontal would just waste horizontal space. |
+| **Category order** | Sort it descending, with the failing offices first. | Reordering would destroy the only structure here, and the reader would have to hunt for each office by name. The failing two are called out in the panel. |
+| **No axis labels or gridlines** | Add a y-axis so the scale is explicit. | Each bar already states its value, so an axis would be repetitive clutter. The scale starts at zero, so nothing is exaggerated. |
+| **No 90% reference line** | Draw the standard so "below" is visible. | A percentage-point gap is more explicit than a line. |
+| **Same five offices, same quarter** | Trim it to the two that matter. | To show the other three comply, we have to show the standard was applied to all five. Leaving them off would prompt the question "what about the others?" and the slide already answers it. |
+| **Color** | Color the two failing bars red. | Most business slides use color for emphasis. It does not help colorblind or visually impaired readers, and it makes the chart carry an argument the title should make. The annotation panel does the emphasis work. |
 
 ## What I would change if the audience changed
 
