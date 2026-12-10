@@ -18,14 +18,14 @@ the bullets are doing something the data cannot support.
 | # | Element | Before | After | Why |
 |---|---|---|---|---|
 | 1 | **Title** | "September: faster decisions since triage" | "Decisions are 4 days faster than August" | The original title states a relationship that cannot be backed up by the evidence in the data. The new title accurately and clearly states the value the user needs to know. |
-| 2 | **Subtitle** | None | "September also has the quarter's best on-time share. Whether triage caused either is not yet established." | This must be stated on the slide. Otherwise, it may compromise the Director's signature. |
+| 2 | **Subtitle** | None | "September also has the quarter's best on-time share. Whether triage caused either is not yet established." | This must be stated on the slide. If it is left to the meeting instead, the Director signs against a claim the data does not support. |
 | 3 | **Bullets 2 and 3** | "Median time to decision is down 4 days on August." / "September has the best share..." | Removed | Both essentially say 'look at the table.' This adds zero value to the slide and slows the user down. |
-| 4 | **Bullet 1** | "Triage went live in all five offices on 2 September." | Moved into the note under "What this supports". | This is not 'evidence' of anything. It should be listed as a caveat. |
+| 4 | **Bullet 1** | "Triage went live in all five offices on 2 September." | Moved into the note under "What this supports". | This is not evidence for anything. It belongs with the caveats, because it is a reason to doubt the attribution rather than support it. |
 | 5 | **Bullet 4** | "We suggest the Q3 return cover note credits the intake triage team." | Replaced by an explicit decision block. | This should be treated as a decision and placed first on the slide. Recommendations listed as bullet points on a slide are generally ignored. |
-| 6 | **Layout** | Table left, bullets underneath. | Table left, claim-boundary panel right, decision band across the bottom. | The slide has now been structured in the order the user would take action: first the issue is presented, then why it is still an issue, then the required action. |
+| 6 | **Layout** | Table on the left, with the bullets underneath. | Table left, claim-boundary panel right, decision band across the bottom. | The slide has now been structured in the order the user would take action: first the issue is presented, then why it is still an issue, then the required action. |
 | 7 | **Table headers** | "Month of filing" / "Median days, filing to decision" / "Decided within standard" | "Month" / "Median days" / "Within standard" | Writing out the units fully would take up too much vertical space and look too cluttered, as some values have many digits. |
 | 8 | **Table styling** | Default Office blue header, banded rows. | Top rule, muted header, unbanded rows, right-aligned numbers. | Banding and color header are not required as alignment can be done with rules, and in fact rules do not have 'weight' like banding and color headers do. |
-| 9 | **Empty state** | Table floating in the upper-left third of the slide. | Table anchored left, panel right, balanced footer. | The original left two thirds of the slide blank while cramming everything into one column. |
+| 9 | **Empty state** | Table floating in the upper-left third of the slide. | Table anchored left, panel right, balanced footer. | The original left two thirds of the slide blank, with everything crammed into a single column at the top left. |
 
 ## Left deliberately unchanged
 

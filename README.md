@@ -22,8 +22,8 @@ Each sample folder contains:
 | File | What it is |
 |---|---|
 | `before.pptx` | The slide as it was received, rebuilt here rather than copied from anyone's deck. |
-| `after.pptx` | The reconstruction, as a real PowerPoint file. |
-| `before.png` / `after.png` | Renders, so it can be reviewed without PowerPoint. |
+| `after.pptx` | The reconstruction, saved as a real PowerPoint file so it can be opened and checked. |
+| `before.png` / `after.png` | Renders of both slides, so the work can be reviewed without opening PowerPoint. |
 | `changelog.md` | Reasons for the edits made and why some elements of the slide were left unchanged. |
 
 ---
